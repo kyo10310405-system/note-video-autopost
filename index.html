@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Note Video Autopost</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Note Video Autopost</h1>
+  <p><a href="./">ホーム / Home</a><a href="terms.html">利用規約 / Terms of Service</a><a href="privacy.html">プライバシーポリシー / Privacy Policy</a></p>
+</header>
+
+<section>
+<h2>このツールについて</h2>
+<p><strong>Note Video Autopost</strong> は、坂元恭平が運営するYouTubeチャンネル「リツの開発ノート｜AI活用・システム開発」の動画づくりを自動化する個人用ツールです。運営者のパソコンだけで動き、運営者以外の方が利用することはありません。</p>
+
+<h3>しくみ</h3>
+<ol>
+  <li>運営者自身のNote記事、またはオリジナルの「初心者向けAI講座」の台本から、スライド・字幕・AI音声の解説動画を作ります。</li>
+  <li><strong>YouTube Data API（YouTube API サービス）</strong>を使い、運営者自身のYouTubeチャンネルへ非公開でアップロードします。講座の動画は運営者自身の再生リストに追加します。</li>
+  <li>講座のショート動画は、<strong>TikTok Content Posting API</strong>を使い、運営者自身のTikTokアカウントの受信箱へ<strong>下書き</strong>として送ります。キャプションの入力と投稿は、運営者がTikTokアプリで手動で行います。</li>
+  <li>動画を公開するかどうかは、運営者が内容を確認してから決めます。</li>
+</ol>
+
+<h3>使用する権限</h3>
+<ul>
+  <li>YouTube: <code>youtube.upload</code>（動画とサムネイルのアップロード）、<code>youtube</code>（運営者自身の再生リストへの追加）</li>
+  <li>TikTok: <code>user.info.basic</code>（ログインしたアカウントの識別）、<code>video.upload</code>（受信箱への下書きの送信）</li>
+</ul>
+<p>他人のアカウント、視聴データ、コメント、フォロワー情報などにはアクセスしません。</p>
+
+<h3>リンク</h3>
+<ul>
+  <li>YouTubeチャンネル: <a href="https://www.youtube.com/channel/UCF6G4OqJCUaonrQaR0RhO0Q">https://www.youtube.com/channel/UCF6G4OqJCUaonrQaR0RhO0Q</a></li>
+  <li>Note: <a href="https://note.com/quiet_tulip6960">https://note.com/quiet_tulip6960</a></li>
+  <li><a href="terms.html">利用規約</a> / <a href="privacy.html">プライバシーポリシー</a></li>
+</ul>
+</section>
+
+<section class="lang" lang="en">
+<h2>About this tool</h2>
+<p><strong>Note Video Autopost</strong> is a personal tool operated by Kyohei Sakamoto (the "Operator") to automate video production for the Operator's own YouTube channel. It runs only on the Operator's computer and is not used by anyone else.</p>
+
+<h3>How it works</h3>
+<ol>
+  <li>Creates explainer videos (slides, subtitles and AI narration) from the Operator's own Note articles or from original scripts for a beginner AI course.</li>
+  <li>Uploads them privately to the Operator's own YouTube channel using the <strong>YouTube Data API (YouTube API Services)</strong>, and adds course videos to the Operator's own playlist.</li>
+  <li>Sends the course's short videos to the Operator's own TikTok inbox <strong>as drafts</strong> using the <strong>TikTok Content Posting API</strong>. The Operator adds the caption and publishes each draft manually in the TikTok app.</li>
+  <li>The Operator reviews every video before deciding to make it public.</li>
+</ol>
+
+<h3>Permissions used</h3>
+<ul>
+  <li>YouTube: <code>youtube.upload</code> (upload videos and thumbnails), <code>youtube</code> (add videos to the Operator's own playlist)</li>
+  <li>TikTok: <code>user.info.basic</code> (identify the signed-in account), <code>video.upload</code> (send drafts to the inbox)</li>
+</ul>
+<p>The tool does not access other people's accounts, analytics, comments or follower data.</p>
+</section>
+
+<footer>Developed with YouTube API Services and TikTok for Developers. / 最終更新日 Last updated: 2026-12-09</footer>
+</body>
+</html>
